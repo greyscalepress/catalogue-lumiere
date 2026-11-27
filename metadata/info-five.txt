@@ -42,6 +42,7 @@
 #54:"Le Carnaval de Nice en 1897",
 #55:"Le Carnaval et la Mi-carême à Paris en 1897",
 #56:"Exposition universelle de Paris 1900",
+#58:"Manœuvres à Béligneux"
 #61:"Le Grand Prix à Paris",
 #62:"Les fêtes de Paris en 1899",
 #63:"La Sainte-Agathe à Maillane",
@@ -51,8 +52,10 @@
 #67:"Les sorties d'usine",
 #71:"Les régions françaises à l'Exposition universelle",
 #74:"Les chasseurs alpins",
+#75:"",
 #78:"Manouvres à la préfecture de Lyon",
 #80:"Jubilé de la reine Victoria",
+#81:"Panoramas de Belfast à Kinstown",
 #82:"Obsèques de la reine Victoria",
 #83:"Couronnement du roi Édouard VII",
 #84:"Danseuses cambodgiennes",

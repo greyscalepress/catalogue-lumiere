@@ -26,9 +26,9 @@ Here is the key to the table:
 16. "info-2": mysterious metadata.
 17. "info-3": mysterious metadata.
 18. "info-4": mysterious metadata.
-19. "info-5": mysterious metadata.
+19. "info-5": Series, categories. 36 elements.
 20. "info-6": mysterious metadata.
-21. "info-7": mysterious metadata.
+21. "info-7": Series, Sub-categories of Info-5. 66 elements.
 22. "id-events": mysterious metadata.
 23. "id-genres": mysterious metadata. 14 elements.
 24. "id-sujet": types of people (acrobats, peasants, children...).

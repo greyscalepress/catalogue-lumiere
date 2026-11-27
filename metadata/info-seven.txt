@@ -12,6 +12,7 @@
 #18:"Chiens savants",
 #20:"Foottit et Chocolat",
 #21:"Félicien Trewey",
+#22:"",
 #23:"Lina de Ferkel",
 #24:"Le tsar à Cherbourg",
 #25:"Le tsar à Paris",
